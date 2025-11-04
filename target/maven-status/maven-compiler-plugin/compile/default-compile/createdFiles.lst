@@ -1,0 +1,10 @@
+META-INF/CompilerHints
+com/example/benchmark/jmh_generated/OptionBenchmark_jmhType_B3.class
+META-INF/BenchmarkList
+com/example/benchmark/OptionBenchmark.class
+com/example/benchmark/jmh_generated/OptionBenchmark_jmhType.class
+com/example/benchmark/jmh_generated/OptionBenchmark_sumNulls_jmhTest.class
+com/example/benchmark/jmh_generated/OptionBenchmark_jmhType_B1.class
+com/example/benchmark/jmh_generated/OptionBenchmark_sumSimple_jmhTest.class
+com/example/benchmark/jmh_generated/OptionBenchmark_sumOptional_jmhTest.class
+com/example/benchmark/jmh_generated/OptionBenchmark_jmhType_B2.class

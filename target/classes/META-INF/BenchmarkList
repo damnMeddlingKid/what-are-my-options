@@ -1,0 +1,3 @@
+JMH S 37 com.example.benchmark.OptionBenchmark S 68 com.example.benchmark.jmh_generated.OptionBenchmark_sumNulls_jmhTest S 8 sumNulls S 11 AverageTime E A 1 1 1 E I 1 2 E E I 1 5 E E I 1 1 E E E E E E U 12 MICROSECONDS E E 
+JMH S 37 com.example.benchmark.OptionBenchmark S 71 com.example.benchmark.jmh_generated.OptionBenchmark_sumOptional_jmhTest S 11 sumOptional S 11 AverageTime E A 1 1 1 E I 1 2 E E I 1 5 E E I 1 1 E E E E E E U 12 MICROSECONDS E E 
+JMH S 37 com.example.benchmark.OptionBenchmark S 69 com.example.benchmark.jmh_generated.OptionBenchmark_sumSimple_jmhTest S 9 sumSimple S 11 AverageTime E A 1 1 1 E I 1 2 E E I 1 5 E E I 1 1 E E E E E E U 12 MICROSECONDS E E 
